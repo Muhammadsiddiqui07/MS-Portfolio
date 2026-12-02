@@ -130,7 +130,7 @@ export const EXPERIENCES = [
     role: "MERN Stack Developer (Associate)",
     company: "AHST Visions",
     location: "Karachi · Hybrid",
-    period: "Dec 2024 – Present",
+    period: "Dec 2025 – Present",
     current: true,
     monogram: "A",
     summary:
@@ -147,7 +147,7 @@ export const EXPERIENCES = [
     role: "Frontend Developer Intern",
     company: "Nexus",
     location: "Karachi",
-    period: "Sep 2024 – Nov 2024",
+    period: "Sep 2025 – Nov 2025",
     current: false,
     monogram: "N",
     summary:
