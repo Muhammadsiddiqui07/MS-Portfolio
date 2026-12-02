@@ -1,0 +1,127 @@
+[
+  {
+    "id": "gradiant",
+    "title": "GRADIANT",
+    "subtitle": "AI-Powered Study Assistant · Final-Year Project",
+    "category": "Full-Stack",
+    "featured": true,
+    "status": "Final-Year Project (2026–2027)",
+    "description": "An intelligent study workspace built for university students to turn lecture slides, PDFs, and notes into structured summaries, adaptive quizzes, and spaced-repetition flashcards. Engineered with a modular MERN architecture and a Python AI pipeline for document parsing and context-aware Q&A.",
+    "highlights": [
+      "Document ingestion & chunked semantic retrieval for syllabus-grounded answers",
+      "Adaptive quiz & flashcard generator with progress analytics dashboard",
+      "Role-secured REST APIs with JWT authentication and clean responsive UI"
+    ],
+    "tech": [
+      "Next.js",
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Python",
+      "Tailwind CSS"
+    ],
+    "imageKey": "gradiant",
+    "liveUrl": "https://github.com/Muhammadsiddiqui07",
+    "githubUrl": "https://github.com/Muhammadsiddiqui07"
+  },
+  {
+    "id": "freshmart",
+    "title": "FreshMart",
+    "subtitle": "Full-Stack E-Commerce Grocery Platform",
+    "category": "Full-Stack",
+    "featured": false,
+    "status": "Production Build",
+    "description": "End-to-end online grocery store featuring category filtering, instant search, persistent shopping cart, checkout flow, and a protected Admin Dashboard for real-time product CRUD and order management.",
+    "highlights": [
+      "JWT-authenticated customer & admin workflows",
+      "Real-time cart state & inventory sync across Express REST APIs"
+    ],
+    "tech": [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Tailwind CSS",
+      "JWT"
+    ],
+    "imageKey": "freshmart",
+    "liveUrl": "https://github.com/Muhammadsiddiqui07",
+    "githubUrl": "https://github.com/Muhammadsiddiqui07"
+  },
+  {
+    "id": "inventory-rbac",
+    "title": "StockPulse Inventory",
+    "subtitle": "RBAC Inventory & Supplier Management System",
+    "category": "Full-Stack",
+    "featured": false,
+    "status": "MERN Application",
+    "description": "Scalable inventory control suite built with Role-Based Access Control (RBAC), dynamic supplier tracking, automated low-stock alerts, and audit-ready CRUD endpoints.",
+    "highlights": [
+      "Granular admin, manager, and staff permissions via JWT middleware",
+      "Automated threshold alerts and supplier ledger tracking"
+    ],
+    "tech": [
+      "MongoDB",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "REST API",
+      "JWT"
+    ],
+    "imageKey": "inventory",
+    "liveUrl": "https://github.com/Muhammadsiddiqui07",
+    "githubUrl": "https://github.com/Muhammadsiddiqui07"
+  },
+  {
+    "id": "live-attendance",
+    "title": "Live Attendance Server",
+    "subtitle": "Multi-Threaded TCP Socket Network System",
+    "category": "Backend & Systems",
+    "featured": false,
+    "status": "Systems Project",
+    "description": "Real-time client-server attendance engine built on raw TCP sockets in C#, featuring concurrent thread synchronization and session management for simultaneous client check-ins.",
+    "highlights": [
+      "Thread-safe connection pooling for concurrent classroom/office clients",
+      "Custom lightweight binary/text protocol over TCP sockets"
+    ],
+    "tech": ["C#", ".NET", "TCP Sockets", "Multi-threading"],
+    "imageKey": "attendance",
+    "liveUrl": "",
+    "githubUrl": "https://github.com/Muhammadsiddiqui07"
+  },
+  {
+    "id": "traffic-dfa",
+    "title": "DFA Traffic Controller",
+    "subtitle": "4-Way Intersection Finite State Machine",
+    "category": "Frontend",
+    "featured": false,
+    "status": "Interactive Simulation",
+    "description": "Deterministic Finite Automata (DFA) simulation modeling a 4-way urban intersection with deterministic signal transitions, pedestrian timing, and custom React state hooks.",
+    "highlights": [
+      "Zero-ambiguity state transition matrix mapped from automata theory",
+      "Interactive cycle controls with real-time phase visualization"
+    ],
+    "tech": ["React.js", "Tailwind CSS", "Custom Hooks", "DFA Theory"],
+    "imageKey": "traffic",
+    "liveUrl": "https://github.com/Muhammadsiddiqui07",
+    "githubUrl": "https://github.com/Muhammadsiddiqui07"
+  },
+  {
+    "id": "knn-classifier",
+    "title": "KNN Classification Pipeline",
+    "subtitle": "Supervised Machine Learning Evaluation Suite",
+    "category": "AI / ML",
+    "featured": false,
+    "status": "Python ML",
+    "description": "End-to-end machine learning classification pipeline using K-Nearest Neighbors, covering data cleaning, feature scaling, k-value tuning, accuracy metrics, and confusion matrix plots.",
+    "highlights": [
+      "Automated preprocessing & train/test stratification",
+      "Visualized confusion matrix & k-hyperparameter performance curve"
+    ],
+    "tech": ["Python", "Scikit-Learn", "Pandas", "NumPy", "Matplotlib"],
+    "imageKey": "knn",
+    "liveUrl": "",
+    "githubUrl": "https://github.com/Muhammadsiddiqui07"
+  }
+]

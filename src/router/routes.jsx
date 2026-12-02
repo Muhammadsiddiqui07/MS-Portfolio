@@ -1,7 +1,7 @@
 import { HashRouter as Router, Routes, Route } from "react-router-dom";
-import MainPage from "../pages/main";
+import MainPage from "../pages/Main";
 
-function MyRoutes() {
+export default function MyRoutes() {
   return (
     <Router>
       <Routes>
@@ -10,5 +10,3 @@ function MyRoutes() {
     </Router>
   );
 }
-
-export default MyRoutes;
